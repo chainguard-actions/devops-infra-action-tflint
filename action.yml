@@ -24,7 +24,7 @@ inputs:
     default: "true"
 runs:
   using: docker
-  image: docker://devopsinfra/action-tflint@sha256:6ff7a17eefe1dc74d8b8ac8dd8d9a7632debaa119d1c1df5468a78fe02a0d473 # v1.0.3
+  image: docker://devopsinfra/action-tflint:v1.0.3@sha256:6ff7a17eefe1dc74d8b8ac8dd8d9a7632debaa119d1c1df5468a78fe02a0d473
 branding:
   color: purple
   icon: upload-cloud
